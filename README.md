@@ -13,7 +13,7 @@
 
 ### 👨‍💻 About Me
 
-👋 Hi! I'm Ozcan, a 1st-year Computer Science student.  
+👋 Hi! I'm Ozcan, a 2st-year Computer Science student.  
 
 💻 Passionate about coding, building projects, and learning new technologies.  
 
